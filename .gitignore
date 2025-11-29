@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+*.egg-info/
+
+# Environment
+.env
+.env.local
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Logs
+*.log
+
+# Database
+*.db
+*.sqlite
+
+# Credentials (NEVER commit)
+credentials.json
+token.json
+*.pickle
